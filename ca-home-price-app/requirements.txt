@@ -1,0 +1,9 @@
+streamlit
+streamlit-searchbox
+pandas
+numpy
+scikit-learn
+sqlalchemy
+psycopg[binary]
+xgboost==3.4.1
+requests
