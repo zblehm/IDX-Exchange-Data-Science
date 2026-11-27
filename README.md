@@ -48,11 +48,11 @@ Users enter a California property address and receive:
 
 ### Home Search Interface
 
-![Alt text](../app_interface.png?raw=true "Application Interface")
+![Alt text](screenshots/app_interface.png?raw=true "Application Interface")
 
 ### Valuation Results with Map
 
-![Alt text](../app_interface.png?raw=true "Application Example Results")
+![Alt text](screenshots/app_interface.png?raw=true "Application Example Results")
 
 
 ---
