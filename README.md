@@ -195,36 +195,6 @@ Example:
 
 ---
 
-## Repository Structure
-
-```text
-IDX-Exchange-Data-Science/
-│
-├── notebooks/
-│
-├── data/
-│
-├── models/
-│
-├── outputs/
-│
-├── ca-home-price-app/
-│   │
-│   ├── app.py
-│   ├── features.py
-│   ├── ingest.py
-│   ├── requirements.txt
-│   ├── docker-compose.yml
-│   │
-│   ├── data/
-│   ├── model/
-│   └── ...
-│
-└── README.md
-```
-
----
-
 ## Technology Stack
 
 ### Data Science
