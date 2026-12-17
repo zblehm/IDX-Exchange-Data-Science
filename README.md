@@ -52,7 +52,7 @@ Users enter a California property address and receive:
 
 ### Valuation Results with Map
 
-![Alt text](screenshots/app_interface.png?raw=true "Application Example Results")
+![Alt text](screenshots/app_results.png?raw=true "Application Example Results")
 
 
 ---
