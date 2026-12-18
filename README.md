@@ -304,8 +304,6 @@ This script:
 2. Loads the property data.
 3. Builds the local dataset used by the application.
 
-TODO: Update with any additional ingestion steps or environment variables.
-
 ---
 
 ## Running the Streamlit Application
@@ -329,6 +327,11 @@ http://localhost:8501
 ```
 
 Open the URL in your browser (this should happen automatically) and begin generating property value estimates.
+
+---
+
+## Project Presentation
+[Watch the Group Presentation Video](https://drive.google.com/file/d/1ZBXEX22rNpDCQrS_0xeisQ-PILpOaaFK/view?usp=sharing)
 
 ---
 
